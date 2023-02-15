@@ -18,7 +18,7 @@ title: "<title>"
 * The title attribute will set the article title when deployed to the Help Center.
 * Do not use a heading for the title.
 * The title should be surrounded by double quotes.
-* The title should be written in TitleCase, i.e only the first word is capitalized, except for 'Arduino', product names, etc.
+* The title should be written in sentence case, i.e only the first word is capitalized, except for 'Arduino', product names, etc.
 
 Note the quotation marks around the title. The first word, the Arduino name, and names of product/services should be capitalized.
 
